@@ -1,25 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 172" width="860" height="172" role="img" aria-label="Zhifei Mi, Software Engineer, Technical Lead &amp; Project Manager">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 104" width="860" height="104" role="img" aria-label="Zhifei Mi, Software Engineer, Technical Lead &amp; Project Manager">
   <title>Zhifei Mi, Software Engineer, Technical Lead &amp; Project Manager</title>
   <desc>Distributed backend platforms, full-stack web products, applied ML, and agentic engineering. PMP®, AWS Solutions Architect Professional, ACS Certified Software Engineer</desc>
   <style>.t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; font-variant-numeric: tabular-nums; }</style>
 <line x1="0" y1="2" x2="860" y2="2" stroke="#d8dee2" stroke-width="1"/>
 <rect x="0" y="1" width="48" height="2" fill="#0b5d69"/>
-<text class="t" x="0" y="52" font-size="36" font-weight="600" letter-spacing="-0.03em" fill="#11181c">Zhifei Mi</text>
-<text class="t" x="860" y="36" text-anchor="end" font-size="13" font-weight="500" fill="#4c5b61">NSW, Australia</text>
-<text class="t" x="860" y="54" text-anchor="end" font-size="13" font-weight="500" fill="#0b5d69">zhifeis.tech</text>
-<line x1="0" y1="74" x2="860" y2="74" stroke="#d8dee2" stroke-width="1"/>
-<text class="t" x="0" y="102" font-size="15.5" font-weight="600" fill="#11181c">Software Engineer, Technical Lead &amp; Project Manager</text>
-<text class="t" x="0" y="126" font-size="13.5" font-weight="400" fill="#4c5b61">Distributed backend platforms, full-stack web products, applied ML, and agentic engineering.</text>
-<text class="t" x="0" y="154" font-size="12.5" font-weight="500" fill="#11181c">PMP®<tspan fill="#0b5d69" dx="8">·</tspan><tspan dx="8">AWS Solutions Architect Professional</tspan><tspan fill="#0b5d69" dx="8">·</tspan><tspan dx="8">ACS Certified Software Engineer</tspan></text>
+<text class="t" x="0" y="34" font-size="18" font-weight="600" letter-spacing="-0.015em" fill="#11181c">Software Engineer, Technical Lead &amp; Project Manager</text>
+<text class="t" x="0" y="59" font-size="13.5" font-weight="400" fill="#4c5b61">Distributed backend platforms, full-stack web products, applied ML, and agentic engineering.</text>
+<text class="t" x="0" y="87" font-size="12.5" font-weight="500" fill="#11181c">PMP®<tspan fill="#0b5d69" dx="8">·</tspan><tspan dx="8">AWS Solutions Architect Professional</tspan><tspan fill="#0b5d69" dx="8">·</tspan><tspan dx="8">ACS Certified Software Engineer</tspan></text>
 <g aria-hidden="true">
-  <line x1="744" y1="104" x2="860" y2="104" stroke="#b7c2c8" stroke-width="1" opacity="0.55"/>
-  <line x1="776" y1="128" x2="860" y2="128" stroke="#b7c2c8" stroke-width="1" opacity="0.55"/>
-  <line x1="744" y1="152" x2="832" y2="152" stroke="#b7c2c8" stroke-width="1" opacity="0.55"/>
-  <line x1="776" y1="92" x2="776" y2="156" stroke="#b7c2c8" stroke-width="1" opacity="0.55"/>
-  <line x1="804" y1="104" x2="804" y2="128" stroke="#b7c2c8" stroke-width="1" opacity="0.55"/>
-  <line x1="832" y1="92" x2="832" y2="156" stroke="#b7c2c8" stroke-width="1" opacity="0.55"/>
-  <rect x="774.5" y="102.5" width="3" height="3" fill="#0b5d69" opacity="0.65"/>
-  <rect x="830.5" y="126.5" width="3" height="3" fill="#4c5b61" opacity="0.45"/>
-  <rect x="830.5" y="150.5" width="3" height="3" fill="#0b5d69" opacity="0.35"/>
+  <line x1="744" y1="36" x2="860" y2="36" stroke="#b7c2c8" stroke-width="1" opacity="0.55"/>
+  <line x1="776" y1="60" x2="860" y2="60" stroke="#b7c2c8" stroke-width="1" opacity="0.55"/>
+  <line x1="744" y1="84" x2="832" y2="84" stroke="#b7c2c8" stroke-width="1" opacity="0.55"/>
+  <line x1="776" y1="24" x2="776" y2="88" stroke="#b7c2c8" stroke-width="1" opacity="0.55"/>
+  <line x1="804" y1="36" x2="804" y2="60" stroke="#b7c2c8" stroke-width="1" opacity="0.55"/>
+  <line x1="832" y1="24" x2="832" y2="88" stroke="#b7c2c8" stroke-width="1" opacity="0.55"/>
+  <rect x="774.5" y="34.5" width="3" height="3" fill="#0b5d69" opacity="0.65"/>
+  <rect x="830.5" y="58.5" width="3" height="3" fill="#4c5b61" opacity="0.45"/>
+  <rect x="830.5" y="82.5" width="3" height="3" fill="#0b5d69" opacity="0.35"/>
 </g>
 </svg>
