@@ -6,7 +6,7 @@
 
 | System | Focus | Architecture |
 | --- | --- | --- |
-| [**DentistDSS**](https://dentist.zhifei.org) ([backend](https://github.com/zhifeimi/dentistdss-microservices) · [web](https://github.com/zhifeimi/dentistdss-pwa)) | AI dental clinic platform | 11 Spring Cloud microservices, JWT gateway, Eureka discovery, GenAI triage assistant, PostgreSQL, MongoDB, TypeScript PWA. |
+| [**DentistDSS**](https://dentist.zhifei.org) ([backend](https://github.com/zhifeimi/dentistdss-microservices) · [web](https://github.com/zhifeimi/dentistdss-pwa)) | AI dental clinic platform | Spring Cloud microservices, JWT gateway, Eureka discovery, GenAI triage assistant, PostgreSQL, MongoDB, TypeScript PWA. |
 | [**CarPark**](https://carpark.zhifei.org) ([repo](https://github.com/zhifeimi/car-park)) | Community parking and QR check-in | Spring Boot REST API, MySQL, Deno-first Vue 3 admin and mobile H5 interfaces with live bay allocation. |
 | [**one-memory**](https://github.com/zhifeimi/one-memory) | Local-first coding-agent continuity | Rust CLI for Claude Code and Codex session handoffs with end-to-end encrypted cross-device sync. |
 | [**LMS Noise Cancellation**](https://github.com/zhifeimi/lms_noise_cancellation) | Adaptive acoustic filtering | Python and NumPy Least Mean Squares (LMS) signal-processing experiments and convergence benchmarks. |
@@ -22,4 +22,4 @@
 
 ---
 
-NSW, Australia · [zhifeis.tech](https://www.zhifeis.tech) · [LinkedIn](https://www.linkedin.com/in/zhifeimi/) · [X](https://x.com/zhifeimi) · [mizhifei@gmail.com](mailto:mizhifei@gmail.com)
+NSW, Australia · [zhifeis.tech](https://www.zhifeis.tech) · [LinkedIn](https://www.linkedin.com/in/zhifeimi/) · [X](https://x.com/zhifeimi)
