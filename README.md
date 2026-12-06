@@ -17,7 +17,6 @@
 
 ## Background
 
-- **Experience:** 5+ years shipping telecom, government, and IoT platforms at China DataCom (Software Engineer to Group Leader), now architecting distributed systems and agentic tools in NSW, Australia.
 - **Education:** M.CS (Distinction), University of Wollongong · M.Eng, Arizona State University · B.Eng, Electronic Information Engineering.
 - **Standing:** PMP® · AWS Solutions Architect Professional · ACS Certified Software Engineer · Member of IEEE, ACM, PMI, Engineers Australia.
 
