@@ -18,7 +18,7 @@
 ## Background
 
 - **Education:** M.CS (Distinction), University of Wollongong · M.Eng, Arizona State University · B.Eng, Electronic Information Engineering.
-- **Standing:** PMP® · AWS Solutions Architect Professional · ACS Certified Software Engineer · Member of IEEE, ACM, PMI, Engineers Australia.
+- **Standing:** PMP® · AWS Solutions Architect Professional · ACS Certified Software Engineer.
 
 ---
 
