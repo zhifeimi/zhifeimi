@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 106" width="860" height="106" role="img" aria-label="Repository language footprint and 12-month contribution summary">
+  <title>Repository language footprint and 12-month contribution summary</title>
+  <desc>598 contributions in the past 12 months across owned public and private repositories. TypeScript 32.1%, Java 30.0%, Shell 10.4%, Python 7.6%, GDScript 4.8%, Other 15.1%</desc>
+  <style>.t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; font-variant-numeric: tabular-nums; }</style>
+  <defs>
+<clipPath id="bar-clip"><rect x="0" y="42" width="860" height="8" rx="2" ry="2"/></clipPath>
+  </defs>
+<line x1="0" y1="2" x2="860" y2="2" stroke="#d8dee2" stroke-width="1"/>
+<rect x="0" y="1" width="32" height="2" fill="#0b5d69"/>
+<text class="t" x="0" y="26" font-size="14" font-weight="600" fill="#11181c">Repository language footprint</text>
+<text class="t" x="860" y="26" text-anchor="end" font-size="12" font-weight="400" fill="#4c5b61">Updated 2026-12-06</text>
+<g clip-path="url(#bar-clip)">
+  <rect x="0" y="42" width="272.85" height="8" fill="#0b5d69"/>
+  <rect x="274.85" y="42" width="255" height="8" fill="#2f627a"/>
+  <rect x="531.85" y="42" width="88.4" height="8" fill="#4d7a72"/>
+  <rect x="622.25" y="42" width="64.6" height="8" fill="#5b6c76"/>
+  <rect x="688.85" y="42" width="40.8" height="8" fill="#84939b"/>
+  <rect x="731.65" y="42" width="128.35" height="8" fill="#b2bec4"/>
+</g>
+<rect x="0" y="62" width="7" height="7" rx="1" fill="#0b5d69"/>
+<text class="t" x="13" y="70" font-size="12.5" font-weight="500" fill="#11181c">TypeScript<tspan dx="5" font-weight="400" fill="#4c5b61">32.1%</tspan></text>
+<rect x="149" y="62" width="7" height="7" rx="1" fill="#2f627a"/>
+<text class="t" x="162" y="70" font-size="12.5" font-weight="500" fill="#11181c">Java<tspan dx="5" font-weight="400" fill="#4c5b61">30.0%</tspan></text>
+<rect x="253.6" y="62" width="7" height="7" rx="1" fill="#4d7a72"/>
+<text class="t" x="266.6" y="70" font-size="12.5" font-weight="500" fill="#11181c">Shell<tspan dx="5" font-weight="400" fill="#4c5b61">10.4%</tspan></text>
+<rect x="365.6" y="62" width="7" height="7" rx="1" fill="#5b6c76"/>
+<text class="t" x="378.6" y="70" font-size="12.5" font-weight="500" fill="#11181c">Python<tspan dx="5" font-weight="400" fill="#4c5b61">7.6%</tspan></text>
+<rect x="478" y="62" width="7" height="7" rx="1" fill="#84939b"/>
+<text class="t" x="491" y="70" font-size="12.5" font-weight="500" fill="#11181c">GDScript<tspan dx="5" font-weight="400" fill="#4c5b61">4.8%</tspan></text>
+<rect x="605.2" y="62" width="7" height="7" rx="1" fill="#b2bec4"/>
+<text class="t" x="618.2" y="70" font-size="12.5" font-weight="500" fill="#11181c">Other<tspan dx="5" font-weight="400" fill="#4c5b61">15.1%</tspan></text>
+<text class="t" x="0" y="96" font-size="12" font-weight="400" fill="#4c5b61">598 contributions in the past 12 months across owned public and private repositories.</text>
+</svg>
