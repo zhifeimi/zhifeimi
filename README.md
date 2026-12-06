@@ -11,17 +11,15 @@
 | [**one-memory**](https://github.com/zhifeimi/one-memory) | Local-first coding-agent continuity | Rust CLI for Claude Code and Codex session handoffs with end-to-end encrypted cross-device sync. |
 | [**LMS Noise Cancellation**](https://github.com/zhifeimi/lms_noise_cancellation) | Adaptive acoustic filtering | Python and NumPy Least Mean Squares (LMS) signal-processing experiments and convergence benchmarks. |
 
-## Engineering practice
-
-- **Architecture & backend:** Java, Spring Boot, Spring Cloud, REST APIs, OAuth2/JWT, Hibernate, MyBatis, Python Flask.
-- **Frontend & clients:** TypeScript, React, Vue 3, Tailwind CSS, PWA, Electron.
-- **Agentic & ML systems:** Coding-agent harnesses, multi-agent orchestration, MCP, LangGraph, PyTorch, scikit-learn, Spark.
-- **Cloud, data & infrastructure:** AWS, Oracle Cloud, Docker, Kubernetes, PostgreSQL, MySQL, MongoDB, Redis, Linux, WireGuard.
-- **Delivery & governance:** PMP® methodology, technical roadmaps, architecture reviews, CI/CD standards, cross-functional leadership.
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/background.svg"><img src="./assets/light/background.svg" alt="Experience, education, and professional standing" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/stack.svg"><img src="./assets/light/stack.svg" alt="Technical stack across languages, backend, frontend, agentic ML, data, and cloud" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/activity.svg"><img src="./assets/light/activity.svg" alt="Repository language footprint and 12-month contribution summary" width="100%"></picture>
+
+## Background
+
+- **Experience:** 5+ years shipping telecom, government, and IoT platforms at China DataCom (Software Engineer to Group Leader), now architecting distributed systems and agentic tools in NSW, Australia.
+- **Education:** M.CS (Distinction), University of Wollongong · M.Eng, Arizona State University · B.Eng, Electronic Information Engineering.
+- **Standing:** PMP® · AWS Solutions Architect Professional · ACS Certified Software Engineer · Member of IEEE, ACM, PMI, Engineers Australia.
 
 ---
 

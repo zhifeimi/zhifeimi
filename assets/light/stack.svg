@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 320" width="860" height="320" role="img" aria-label="Technical stack across six engineering domains">
+  <title>Technical stack across six engineering domains</title>
+  <desc>Languages &amp; runtimes: Java, TypeScript, Python, Rust; Backend &amp; distributed systems: Spring Boot, Spring Cloud, REST, OAuth2/JWT; Frontend &amp; client applications: React, Vue 3, Astro, Tailwind CSS; Agentic engineering &amp; ML: Coding-agent harnesses, Multi-agent loops, MCP; Data storage &amp; messaging: PostgreSQL, MySQL, MongoDB, Redis; Cloud, DevOps &amp; networking: AWS, Oracle Cloud, Docker, Kubernetes</desc>
+  <style>.t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; font-variant-numeric: tabular-nums; }</style>
+<text class="t" x="0" y="20" font-size="15" font-weight="600" fill="#11181c">Technical stack</text>
+<text class="t" x="860" y="20" text-anchor="end" font-size="12" font-weight="400" fill="#4c5b61">Production &amp; research tooling</text>
+<line x1="0" y1="32" x2="860" y2="32" stroke="#d8dee2" stroke-width="1"/>
+<rect x="0" y="31" width="32" height="2" fill="#0b5d69"/>
+<line x1="440" y1="44" x2="440" y2="312" stroke="#d8dee2" stroke-width="1"/>
+<line x1="0" y1="130" x2="860" y2="130" stroke="#d8dee2" stroke-width="1"/>
+<line x1="0" y1="226" x2="860" y2="226" stroke="#d8dee2" stroke-width="1"/>
+<text class="t" x="0" y="56" font-size="12.5" font-weight="600" fill="#0b5d69">Languages &amp; runtimes</text>
+<text class="t" x="0" y="76" font-size="13" font-weight="500" fill="#11181c">Java<tspan fill="#5f6e75"> · </tspan>TypeScript<tspan fill="#5f6e75"> · </tspan>Python<tspan fill="#5f6e75"> · </tspan>Rust</text>
+<text class="t" x="0" y="95" font-size="12.5" font-weight="400" fill="#4c5b61">SQL · C# · C · Bash · JavaScript (ES6+)</text>
+<text class="t" x="0" y="113" font-size="12.5" font-weight="400" fill="#4c5b61">Node.js · Deno · JVM</text>
+<text class="t" x="462" y="56" font-size="12.5" font-weight="600" fill="#0b5d69">Backend &amp; distributed systems</text>
+<text class="t" x="462" y="76" font-size="13" font-weight="500" fill="#11181c">Spring Boot<tspan fill="#5f6e75"> · </tspan>Spring Cloud<tspan fill="#5f6e75"> · </tspan>REST<tspan fill="#5f6e75"> · </tspan>OAuth2/JWT</text>
+<text class="t" x="462" y="95" font-size="12.5" font-weight="400" fill="#4c5b61">Eureka · API Gateway · OpenFeign · Hibernate / JPA</text>
+<text class="t" x="462" y="113" font-size="12.5" font-weight="400" fill="#4c5b61">MyBatis · Python Flask · Swagger / OpenAPI</text>
+<text class="t" x="0" y="152" font-size="12.5" font-weight="600" fill="#0b5d69">Frontend &amp; client applications</text>
+<text class="t" x="0" y="172" font-size="13" font-weight="500" fill="#11181c">React<tspan fill="#5f6e75"> · </tspan>Vue 3<tspan fill="#5f6e75"> · </tspan>Astro<tspan fill="#5f6e75"> · </tspan>Tailwind CSS</text>
+<text class="t" x="0" y="191" font-size="12.5" font-weight="400" fill="#4c5b61">PWA · Electron · Vite · HTML5 / CSS3 / SCSS</text>
+<text class="t" x="0" y="209" font-size="12.5" font-weight="400" fill="#4c5b61">Material UI · Three.js · WebGL</text>
+<text class="t" x="462" y="152" font-size="12.5" font-weight="600" fill="#0b5d69">Agentic engineering &amp; ML</text>
+<text class="t" x="462" y="172" font-size="13" font-weight="500" fill="#11181c">Coding-agent harnesses<tspan fill="#5f6e75"> · </tspan>Multi-agent loops<tspan fill="#5f6e75"> · </tspan>MCP</text>
+<text class="t" x="462" y="191" font-size="12.5" font-weight="400" fill="#4c5b61">LangGraph · LangChain · PyTorch · TensorFlow</text>
+<text class="t" x="462" y="209" font-size="12.5" font-weight="400" fill="#4c5b61">scikit-learn · NumPy · pandas · Spark · DSP</text>
+<text class="t" x="0" y="248" font-size="12.5" font-weight="600" fill="#0b5d69">Data storage &amp; messaging</text>
+<text class="t" x="0" y="268" font-size="13" font-weight="500" fill="#11181c">PostgreSQL<tspan fill="#5f6e75"> · </tspan>MySQL<tspan fill="#5f6e75"> · </tspan>MongoDB<tspan fill="#5f6e75"> · </tspan>Redis</text>
+<text class="t" x="0" y="287" font-size="12.5" font-weight="400" fill="#4c5b61">Oracle · DynamoDB · ActiveMQ · Ehcache</text>
+<text class="t" x="0" y="305" font-size="12.5" font-weight="400" fill="#4c5b61">Schema modeling · Query optimization</text>
+<text class="t" x="462" y="248" font-size="12.5" font-weight="600" fill="#0b5d69">Cloud, DevOps &amp; networking</text>
+<text class="t" x="462" y="268" font-size="13" font-weight="500" fill="#11181c">AWS<tspan fill="#5f6e75"> · </tspan>Oracle Cloud<tspan fill="#5f6e75"> · </tspan>Docker<tspan fill="#5f6e75"> · </tspan>Kubernetes</text>
+<text class="t" x="462" y="287" font-size="12.5" font-weight="400" fill="#4c5b61">Linux · Nginx · Jenkins · GitHub Actions</text>
+<text class="t" x="462" y="305" font-size="12.5" font-weight="400" fill="#4c5b61">WireGuard · VLANs · CI/CD · Monitoring</text>
+</svg>
