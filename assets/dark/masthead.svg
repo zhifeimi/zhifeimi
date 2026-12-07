@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 104" width="860" height="104" role="img" aria-label="Zhifei Mi, Software Engineer, Technical Lead &amp; Project Manager">
   <title>Zhifei Mi, Software Engineer, Technical Lead &amp; Project Manager</title>
-  <desc>Distributed backend platforms, full-stack web products, applied ML, and agentic engineering. PMP®, AWS Solutions Architect Professional, ACS Certified Software Engineer</desc>
+  <desc>Distributed backend platforms, full-stack web products, applied ML, and agentic engineering. PMP®, AWS Certified Solutions Architect, ACS Certified Software Engineer</desc>
   <style>.t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; font-variant-numeric: tabular-nums; }</style>
 <line x1="0" y1="2" x2="860" y2="2" stroke="#253138" stroke-width="1"/>
 <rect x="0" y="1" width="48" height="2" fill="#58c4ce"/>
 <text class="t" x="0" y="34" font-size="18" font-weight="600" letter-spacing="-0.015em" fill="#eef2f3">Software Engineer, Technical Lead &amp; Project Manager</text>
 <text class="t" x="0" y="59" font-size="13.5" font-weight="400" fill="#99aab0">Distributed backend platforms, full-stack web products, applied ML, and agentic engineering.</text>
-<text class="t" x="0" y="87" font-size="12.5" font-weight="500" fill="#eef2f3">PMP®<tspan fill="#58c4ce" dx="8">·</tspan><tspan dx="8">AWS Solutions Architect Professional</tspan><tspan fill="#58c4ce" dx="8">·</tspan><tspan dx="8">ACS Certified Software Engineer</tspan></text>
+<text class="t" x="0" y="87" font-size="12.5" font-weight="500" fill="#eef2f3">PMP®<tspan fill="#58c4ce" dx="8">·</tspan><tspan dx="8">AWS Certified Solutions Architect</tspan><tspan fill="#58c4ce" dx="8">·</tspan><tspan dx="8">ACS Certified Software Engineer</tspan></text>
 <g aria-hidden="true">
   <line x1="744" y1="36" x2="860" y2="36" stroke="#36464f" stroke-width="1" opacity="0.55"/>
   <line x1="776" y1="60" x2="860" y2="60" stroke="#36464f" stroke-width="1" opacity="0.55"/>
