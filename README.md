@@ -13,7 +13,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/stack.svg?v=7b9fd27aa6"><img src="./assets/light/stack.svg?v=7b9fd27aa6" alt="Technical stack across languages, backend, frontend, agentic ML, data, and cloud" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/activity.svg?v=e4b1ef3578"><img src="./assets/light/activity.svg?v=e4b1ef3578" alt="Repository language footprint and 12-month contribution summary" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/activity.svg?v=1e1aca67d0"><img src="./assets/light/activity.svg?v=1e1aca67d0" alt="Repository language footprint and 12-month contribution summary" width="100%"></picture>
 
 ## Background
 
