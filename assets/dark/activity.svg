@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 106" width="860" height="106" role="img" aria-label="Repository language footprint and 12-month contribution summary">
   <title>Repository language footprint and 12-month contribution summary</title>
-  <desc>941 contributions in the past 12 months across owned public and private repositories. Java 42.4%, TypeScript 39.0%, Rust 4.8%, C# 3.0%, Vue 2.9%, Other 7.9%</desc>
+  <desc>945 contributions in the past 12 months across owned public and private repositories. Java 42.2%, TypeScript 38.8%, Rust 4.8%, C# 3.0%, Vue 2.9%, Other 8.3%</desc>
   <style>.t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; font-variant-numeric: tabular-nums; }</style>
   <defs>
 <clipPath id="bar-clip"><rect x="0" y="42" width="860" height="8" rx="2" ry="2"/></clipPath>
@@ -8,19 +8,19 @@
 <line x1="0" y1="2" x2="860" y2="2" stroke="#253138" stroke-width="1"/>
 <rect x="0" y="1" width="32" height="2" fill="#58c4ce"/>
 <text class="t" x="0" y="26" font-size="14" font-weight="600" fill="#eef2f3">Repository language footprint</text>
-<text class="t" x="860" y="26" text-anchor="end" font-size="12" font-weight="400" fill="#99aab0">Updated 2026-12-11</text>
+<text class="t" x="860" y="26" text-anchor="end" font-size="12" font-weight="400" fill="#99aab0">Updated 2026-12-12</text>
 <g clip-path="url(#bar-clip)">
-  <rect x="0" y="42" width="360.4" height="8" fill="#58c4ce"/>
-  <rect x="362.4" y="42" width="331.5" height="8" fill="#4e8ca8"/>
-  <rect x="695.9" y="42" width="40.8" height="8" fill="#5fa093"/>
-  <rect x="738.7" y="42" width="25.5" height="8" fill="#7d929e"/>
-  <rect x="766.2" y="42" width="24.65" height="8" fill="#586973"/>
-  <rect x="792.85" y="42" width="67.15" height="8" fill="#3b4a52"/>
+  <rect x="0" y="42" width="358.7" height="8" fill="#58c4ce"/>
+  <rect x="360.7" y="42" width="329.8" height="8" fill="#4e8ca8"/>
+  <rect x="692.5" y="42" width="40.8" height="8" fill="#5fa093"/>
+  <rect x="735.3" y="42" width="25.5" height="8" fill="#7d929e"/>
+  <rect x="762.8" y="42" width="24.65" height="8" fill="#586973"/>
+  <rect x="789.45" y="42" width="70.55" height="8" fill="#3b4a52"/>
 </g>
 <rect x="0" y="62" width="7" height="7" rx="1" fill="#58c4ce"/>
-<text class="t" x="13" y="70" font-size="12.5" font-weight="500" fill="#eef2f3">Java<tspan dx="5" font-weight="400" fill="#99aab0">42.4%</tspan></text>
+<text class="t" x="13" y="70" font-size="12.5" font-weight="500" fill="#eef2f3">Java<tspan dx="5" font-weight="400" fill="#99aab0">42.2%</tspan></text>
 <rect x="104.6" y="62" width="7" height="7" rx="1" fill="#4e8ca8"/>
-<text class="t" x="117.6" y="70" font-size="12.5" font-weight="500" fill="#eef2f3">TypeScript<tspan dx="5" font-weight="400" fill="#99aab0">39.0%</tspan></text>
+<text class="t" x="117.6" y="70" font-size="12.5" font-weight="500" fill="#eef2f3">TypeScript<tspan dx="5" font-weight="400" fill="#99aab0">38.8%</tspan></text>
 <rect x="253.6" y="62" width="7" height="7" rx="1" fill="#5fa093"/>
 <text class="t" x="266.6" y="70" font-size="12.5" font-weight="500" fill="#eef2f3">Rust<tspan dx="5" font-weight="400" fill="#99aab0">4.8%</tspan></text>
 <rect x="351.2" y="62" width="7" height="7" rx="1" fill="#7d929e"/>
@@ -28,6 +28,6 @@
 <rect x="434" y="62" width="7" height="7" rx="1" fill="#586973"/>
 <text class="t" x="447" y="70" font-size="12.5" font-weight="500" fill="#eef2f3">Vue<tspan dx="5" font-weight="400" fill="#99aab0">2.9%</tspan></text>
 <rect x="524.2" y="62" width="7" height="7" rx="1" fill="#3b4a52"/>
-<text class="t" x="537.2" y="70" font-size="12.5" font-weight="500" fill="#eef2f3">Other<tspan dx="5" font-weight="400" fill="#99aab0">7.9%</tspan></text>
-<text class="t" x="0" y="96" font-size="12" font-weight="400" fill="#99aab0">941 contributions in the past 12 months across owned public and private repositories.</text>
+<text class="t" x="537.2" y="70" font-size="12.5" font-weight="500" fill="#eef2f3">Other<tspan dx="5" font-weight="400" fill="#99aab0">8.3%</tspan></text>
+<text class="t" x="0" y="96" font-size="12" font-weight="400" fill="#99aab0">945 contributions in the past 12 months across owned public and private repositories.</text>
 </svg>
