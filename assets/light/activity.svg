@@ -8,7 +8,7 @@
 <line x1="0" y1="2" x2="860" y2="2" stroke="#d8dee2" stroke-width="1"/>
 <rect x="0" y="1" width="32" height="2" fill="#0b5d69"/>
 <text class="t" x="0" y="26" font-size="14" font-weight="600" fill="#11181c">Repository language footprint</text>
-<text class="t" x="860" y="26" text-anchor="end" font-size="12" font-weight="400" fill="#4c5b61">Updated 2026-12-13</text>
+<text class="t" x="860" y="26" text-anchor="end" font-size="12" font-weight="400" fill="#4c5b61">Updated 2026-12-14</text>
 <g clip-path="url(#bar-clip)">
   <rect x="0" y="42" width="358.7" height="8" fill="#0b5d69"/>
   <rect x="360.7" y="42" width="329.8" height="8" fill="#2f627a"/>
